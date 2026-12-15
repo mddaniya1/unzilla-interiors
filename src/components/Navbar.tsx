@@ -80,7 +80,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute, onNavigate }) => {
             : 'pl-[20px] pr-[12px] min-[810px]:px-[36px] min-[1000px]:p-0'
         }`}
       >
-        {/* Left Brand Notch: Warm Sand #EAE4D7 background with Earthy Olive Taupe #726E5B SIRO STUDIO wordmark */}
+        {/* Left Brand Notch: Warm Sand #EAE4D7 background with Siro geometric wordmark */}
         <div
           className={`flex h-[44px] items-center justify-start overflow-hidden rounded-b-[32px] bg-[#EAE4D7] transition-all duration-[700ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
             menuOpen ? 'w-0 px-0 opacity-0' : 'w-auto px-[24px] opacity-100'
@@ -94,9 +94,14 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute, onNavigate }) => {
               setMenuOpen(false);
               onNavigate({ page: 'home' });
             }}
-            className="font-display text-[14px] font-bold leading-[1em] tracking-[-0.02em] text-[#726E5B] whitespace-nowrap shrink-0 transition-colors duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:text-[#2E2D26] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#726E5B] rounded-sm"
+            className="flex h-[24px] w-[58px] shrink-0 items-center justify-center overflow-hidden rounded-sm transition-opacity duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:opacity-75 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#726E5B]"
           >
-            {SITE_CONFIG.brandShort}
+            <img
+              src={SITE_CONFIG.logo}
+              alt={SITE_CONFIG.brandFull}
+              className="h-[85px] w-[85px] max-w-none shrink-0 select-none object-contain"
+              draggable={false}
+            />
           </a>
         </div>
 

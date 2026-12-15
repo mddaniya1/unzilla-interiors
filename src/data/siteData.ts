@@ -51,6 +51,7 @@ export const INSTAGRAM_URL = 'https://www.instagram.com/siro_studio/';
 export const SITE_CONFIG = {
   brandShort: 'SIRO STUDIO',
   brandFull: 'Siro Studio',
+  logo: '/assets/aistudio/siro_studio_logoo_f9f48dfc.png',
   founder: 'Saman Jamal',
   category: 'Interior Design & Bespoke Furniture Studio',
   contact: {
