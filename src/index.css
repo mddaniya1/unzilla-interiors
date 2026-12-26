@@ -25,15 +25,19 @@
   src: url("https://framerusercontent.com/assets/KwK0fH9Qx1gAi2nY6HV637MnF0.woff2") format("woff2");
 }
 
-/* Siro Studio Color Tokens (Preserving Exact Typography, Spacing, and Radius Tokens) */
+/* Unzilla Interiors Color Tokens: Cream, Warm Beige, Taupe, Charcoal Grey & Soft Gold/Brass */
 :root {
-  --color-canvas: #EAE4D7;
-  --color-surface: #DFD8C8;
-  --color-surface-warm: #D8D0BE;
-  --color-surface-elevated: #D5CCB8;
-  --color-accent: #726E5B;
-  --color-ink: #2E2D26;
-  --color-border: #C9C1B0;
+  --color-canvas: #F5F1EA;
+  --color-surface: #EAE2D4;
+  --color-surface-warm: #E2D8C7;
+  --color-surface-elevated: #DED3C0;
+  --color-taupe: #6F6052;
+  --color-charcoal: #2C2A29;
+  --color-brass: #B89B6A;
+  --color-brass-light: #C9AD7E;
+  --color-accent: #6F6052;
+  --color-ink: #2C2A29;
+  --color-border: #D4C9B8;
 
   --font-display: "Almarai", system-ui, -apple-system, sans-serif;
   --font-body: "Apfel Grotezk", "Almarai", system-ui, -apple-system, sans-serif;

@@ -21,7 +21,7 @@ export const CasaImage: React.FC<CasaImageProps> = ({
   const [hasError, setHasError] = useState(false);
 
   return (
-    <div className={`relative overflow-hidden bg-[#DFD8C8] ${className}`}>
+    <div className={`relative overflow-hidden bg-[#EAE2D4] ${className}`}>
       {!hasError ? (
         <img
           src={src}
@@ -33,12 +33,12 @@ export const CasaImage: React.FC<CasaImageProps> = ({
         />
       ) : (
         <div
-          className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#EAE4D7] via-[#DFD8C8] to-[#C9C1B0] p-6 text-center"
+          className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#F5F1EA] via-[#EAE2D4] to-[#D4C9B8] p-6 text-center"
           role="img"
           aria-label={alt}
         >
-          <span className="casa-label text-[#726E5B]">SIRO STUDIO</span>
-          <span className="mt-2 max-w-[24ch] text-sm text-[#2E2D26]/75">{alt}</span>
+          <span className="casa-label text-[#6F6052]">UNZILLA INTERIORS</span>
+          <span className="mt-2 max-w-[24ch] text-sm text-[#2C2A29]/75">{alt}</span>
         </div>
       )}
       {withNoise && <div className="casa-noise pointer-events-none absolute inset-0 opacity-15" />}
@@ -52,7 +52,7 @@ interface ArrowCircleButtonProps {
   href?: string;
   target?: string;
   rel?: string;
-  variant?: 'light' | 'olive';
+  variant?: 'light' | 'charcoal';
   className?: string;
 }
 
@@ -70,8 +70,8 @@ export const ArrowCircleButton: React.FC<ArrowCircleButtonProps> = ({
     <span
       className={`group inline-flex items-center gap-3 rounded-[32px] p-[4px_4px_4px_20px] whitespace-nowrap shrink-0 transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.02] hover:gap-4 ${
         isLight
-          ? 'bg-[#EAE4D7] text-[#2E2D26]'
-          : 'bg-[#726E5B] text-[#EAE4D7]'
+          ? 'bg-[#F5F1EA] text-[#2C2A29]'
+          : 'bg-[#2C2A29] text-[#F5F1EA]'
       }`}
     >
       <span className="casa-body text-[16px] leading-[1.3em] tracking-normal">
@@ -80,8 +80,8 @@ export const ArrowCircleButton: React.FC<ArrowCircleButtonProps> = ({
       <span
         className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[32px] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
           isLight
-            ? 'bg-[#726E5B] text-[#EAE4D7]'
-            : 'bg-[#EAE4D7] text-[#726E5B]'
+            ? 'bg-[#2C2A29] text-[#C9AD7E]'
+            : 'bg-[#C9AD7E] text-[#2C2A29]'
         }`}
       >
         <CornerUpRight
@@ -99,7 +99,7 @@ export const ArrowCircleButton: React.FC<ArrowCircleButtonProps> = ({
         target={target}
         rel={rel}
         onClick={onClick}
-        className={`inline-flex min-h-[44px] items-center rounded-[32px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#726E5B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#EAE4D7] ${className}`}
+        className={`inline-flex min-h-[44px] items-center rounded-[32px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B89B6A] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F5F1EA] ${className}`}
       >
         {content}
       </a>
@@ -110,7 +110,7 @@ export const ArrowCircleButton: React.FC<ArrowCircleButtonProps> = ({
     <button
       type="button"
       onClick={onClick}
-      className={`inline-flex min-h-[44px] cursor-pointer items-center rounded-[32px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#726E5B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#EAE4D7] ${className}`}
+      className={`inline-flex min-h-[44px] cursor-pointer items-center rounded-[32px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B89B6A] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F5F1EA] ${className}`}
     >
       {content}
     </button>
@@ -121,5 +121,5 @@ export const SectionLabel: React.FC<{ children: React.ReactNode; className?: str
   children,
   className = '',
 }) => (
-  <p className={`casa-label text-[#726E5B] ${className}`}>{children}</p>
+  <p className={`casa-label text-[#6F6052] ${className}`}>{children}</p>
 );

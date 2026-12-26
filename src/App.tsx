@@ -83,7 +83,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen w-full bg-[#EAE4D7] text-[#2E2D26]">
+      <div className="min-h-screen w-full bg-[#F5F1EA] text-[#2C2A29]">
         <Navbar currentRoute={route} onNavigate={navigate} />
 
         <main>

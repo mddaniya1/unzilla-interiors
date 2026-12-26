@@ -24,10 +24,10 @@ const ProjectCard: React.FC<{
     <button
       type="button"
       onClick={onClick}
-      className="group flex w-full cursor-pointer flex-col items-start gap-5 rounded-[16px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#726E5B]"
+      className="group flex w-full cursor-pointer flex-col items-start gap-5 rounded-[16px] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B89B6A]"
     >
       {/* Exact 16px border-radius image frame */}
-      <div className={`relative w-full overflow-hidden rounded-[16px] bg-[#DFD8C8] ${aspectClass}`}>
+      <div className={`relative w-full overflow-hidden rounded-[16px] bg-[#EAE2D4] ${aspectClass}`}>
         <CasaImage
           src={project.image}
           alt={`${project.title} — ${project.category} in ${project.location}`}
@@ -39,24 +39,24 @@ const ProjectCard: React.FC<{
       {/* Unboxed Metadata Row + Project Summary */}
       <div className="flex w-full items-start justify-between gap-4">
         <div className="flex flex-col gap-1.5">
-          <h3 className="casa-h3 text-[#726E5B] transition-colors duration-200 group-hover:text-[#2E2D26]">
+          <h3 className="casa-h3 text-[#6F6052] transition-colors duration-200 group-hover:text-[#2C2A29]">
             {project.title}
           </h3>
-          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px] text-[#2E2D26]/75">
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px] text-[#2C2A29]/75">
             <span>{project.category}</span>
-            <span aria-hidden="true" className="text-[#726E5B]/50">
+            <span aria-hidden="true" className="text-[#B89B6A]">
               |
             </span>
             <span>{project.location}</span>
-            <span aria-hidden="true" className="text-[#726E5B]/50">
+            <span aria-hidden="true" className="text-[#B89B6A]">
               |
             </span>
             <span className="tabular-nums">{project.year}</span>
           </div>
-          <p className="casa-body mt-1 max-w-[42ch] text-[#2E2D26]/85">{project.summary}</p>
+          <p className="casa-body mt-1 max-w-[42ch] text-[#2C2A29]/85">{project.summary}</p>
         </div>
 
-        <span className="mt-1 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#C9C1B0] text-[#726E5B] transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:border-[#726E5B] group-hover:bg-[#726E5B] group-hover:text-[#EAE4D7]">
+        <span className="mt-1 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#D4C9B8] text-[#6F6052] transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:border-[#2C2A29] group-hover:bg-[#2C2A29] group-hover:text-[#C9AD7E]">
           <CornerUpRight
             strokeWidth={1.5}
             className="h-4 w-4 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:rotate-[360deg]"
@@ -73,7 +73,7 @@ export const SelectedWorkSection: React.FC<SelectedWorkProps> = ({ onSelectProje
   return (
     <section
       id="projects"
-      className="flex w-full flex-col items-center bg-[#EAE4D7] px-6 py-[128px] max-[809px]:px-4 max-[809px]:py-[64px]"
+      className="flex w-full flex-col items-center bg-[#F5F1EA] px-6 py-[128px] max-[809px]:px-4 max-[809px]:py-[64px]"
     >
       <div className="flex w-full max-w-[1280px] flex-col gap-[96px] max-[1199px]:gap-[64px]">
         {/* Header Row */}
@@ -82,7 +82,7 @@ export const SelectedWorkSection: React.FC<SelectedWorkProps> = ({ onSelectProje
             <SectionLabel>{SITE_CONFIG.selectedWork.label}</SectionLabel>
             <h2 className="casa-h2 max-w-[14ch]">{SITE_CONFIG.selectedWork.heading}</h2>
           </div>
-          <p className="casa-body-lg max-w-[38ch] text-[#2E2D26]/85">
+          <p className="casa-body-lg max-w-[38ch] text-[#2C2A29]/85">
             {SITE_CONFIG.selectedWork.subheading}
           </p>
         </div>
@@ -148,15 +148,15 @@ export const FeaturedProjectSection: React.FC<{ onDiscover: (slug: string) => vo
   return (
     <section
       id="featured"
-      className="flex w-full flex-col items-center overflow-hidden bg-[#EAE4D7] px-[24px] py-[32px] max-[809px]:px-[12px] max-[809px]:py-[16px]"
+      className="flex w-full flex-col items-center overflow-hidden bg-[#F5F1EA] px-[24px] py-[32px] max-[809px]:px-[12px] max-[809px]:py-[16px]"
     >
       <motion.div
         ref={containerRef}
         style={{ scale: cardScale }}
         onClick={() => onDiscover(SITE_CONFIG.featuredProject.projectSlug)}
-        className="group relative flex h-[75vh] min-h-[620px] w-full cursor-pointer flex-col items-center justify-center overflow-hidden rounded-[32px] bg-[#DFD8C8] px-6 text-center max-[809px]:h-[590px] max-[809px]:min-h-[590px] max-[809px]:cursor-default"
+        className="group relative flex h-[75vh] min-h-[620px] w-full cursor-pointer flex-col items-center justify-center overflow-hidden rounded-[32px] bg-[#EAE2D4] px-6 text-center max-[809px]:h-[590px] max-[809px]:min-h-[590px] max-[809px]:cursor-default"
       >
-        {/* Background Photo + Warm Deep Charcoal-Olive Scrim */}
+        {/* Background Photo + Warm Charcoal Grey Scrim */}
         <div className="absolute inset-0 z-0">
           <CasaImage
             src={SITE_CONFIG.featuredProject.image}
@@ -164,16 +164,16 @@ export const FeaturedProjectSection: React.FC<{ onDiscover: (slug: string) => vo
             className="h-full w-full"
             imgClassName="transition-transform duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
           />
-          <div className="absolute inset-0 bg-[#2E2D26]/55" />
+          <div className="absolute inset-0 bg-[#2C2A29]/60" />
         </div>
 
         {/* Centered Editorial Overlay */}
         <div className="relative z-10 flex w-full max-w-[912px] flex-col items-center justify-center gap-[28px]">
-          <p className="text-center font-display text-[14px] font-bold leading-[1.3em] tracking-[-0.02em] text-[#EAE4D7]/85">
+          <p className="text-center font-display text-[14px] font-bold leading-[1.3em] tracking-[0.04em] text-[#C9AD7E]">
             {SITE_CONFIG.featuredProject.label}
           </p>
 
-          <h2 className="w-full max-w-[780px] text-center font-display text-[44px] font-normal leading-[0.92em] tracking-[-0.04em] text-[#EAE4D7] text-balance min-[810px]:text-[83px] min-[1200px]:text-[104px]">
+          <h2 className="w-full max-w-[780px] text-center font-display text-[44px] font-normal leading-[0.92em] tracking-[-0.04em] text-[#F5F1EA] text-balance min-[810px]:text-[83px] min-[1200px]:text-[104px]">
             {headingWords.map((word, idx) => (
               <motion.span
                 key={`${word}-${idx}`}
@@ -198,7 +198,7 @@ export const FeaturedProjectSection: React.FC<{ onDiscover: (slug: string) => vo
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: 0.75, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-              className="w-[340px] max-w-full text-center font-body text-[18px] font-normal leading-[1.2em] tracking-[0em] text-[#EAE4D7] text-balance"
+              className="w-[360px] max-w-full text-center font-body text-[18px] font-normal leading-[1.25em] tracking-[0em] text-[#F5F1EA] text-balance"
             >
               {SITE_CONFIG.featuredProject.description}
             </motion.p>

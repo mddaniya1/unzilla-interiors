@@ -3,10 +3,10 @@ export interface ProjectItem {
   slug: string;
   title: string;
   category:
-    | 'Interior Styling & Finishes'
-    | 'Commercial / Hospitality'
-    | 'Residential Lobby & 3D'
-    | 'Bespoke Furniture & Art';
+    | 'Residential Luxury Interiors'
+    | 'Bedroom & Drawing Room Makeovers'
+    | 'Architecture & Turnkey Renovations'
+    | 'Bespoke & Custom Furniture';
   location: string;
   year: string;
   aspectRatio: '4/3' | '3/4' | '5/4';
@@ -45,21 +45,28 @@ export interface PhilosophyItem {
   image: string;
 }
 
-export const INSTAGRAM_HANDLE = '@siro_studio';
-export const INSTAGRAM_URL = 'https://www.instagram.com/siro_studio/';
+export const PHONE_DISPLAY = '+92 330 2595555';
+export const PHONE_HREF = 'tel:+923302595555';
+export const WHATSAPP_URL = 'https://wa.me/923302595555';
+export const INSTAGRAM_HANDLE = '@unzilla.interiors';
+export const INSTAGRAM_URL = 'https://www.instagram.com/unzilla.interiors/';
 
 export const SITE_CONFIG = {
-  brandShort: 'SIRO STUDIO',
-  brandFull: 'Siro Studio',
-  logo: '/assets/aistudio/siro_studio_logoo_f9f48dfc.png',
-  founder: 'Saman Jamal',
-  category: 'Interior Design & Bespoke Furniture Studio',
+  brandShort: 'UNZILLA INTERIORS',
+  brandFull: 'Unzilla Interiors',
+  founder: 'Unzilla Niazi',
+  role: 'Lead Interior Designer',
+  category: 'Interior Design & Architecture',
+  designStyle: 'Contemporary Luxury & Minimalist',
+  serviceAreas: ['DHA Karachi', 'Clifton', 'Karachi'],
   contact: {
-    email: 'hello@sirostudio.pk',
-    emailHref: 'mailto:hello@sirostudio.pk',
+    phone: PHONE_DISPLAY,
+    phoneHref: PHONE_HREF,
+    whatsappUrl: WHATSAPP_URL,
     instagramHandle: INSTAGRAM_HANDLE,
     instagramUrl: INSTAGRAM_URL,
-    location: 'Karachi, Pakistan',
+    location: 'DHA Phase 8, Karachi, Pakistan',
+    serviceAreasLabel: 'DHA Karachi · Clifton · Karachi',
     hours: 'By Appointment · Monday–Saturday',
   },
   navigation: [
@@ -70,263 +77,308 @@ export const SITE_CONFIG = {
     { label: 'Contact', target: 'contact-page' },
   ],
   hero: {
-    headline: 'SIRO STUDIO',
+    headline: 'UNZILLA INTERIORS',
     description:
-      'A Karachi-based interior design and bespoke furniture studio shaping spaces that are less ordinary, and a lot more intentional.',
+      'Led by Unzilla Niazi in DHA Phase 8, Karachi—contemporary luxury and minimalist residences shaped by warm ambient cove lighting, custom upholstered furniture, and soft brass accents.',
     ctaLabel: 'Explore our work',
     ctaTarget: 'projects',
-    image: '/src/assets/images/siro_hero_interior_1797277705415.jpg',
+    image: '/src/assets/images/unzilla_hero_living_1798309562200.jpg',
   },
   studio: {
     label: 'THE STUDIO*',
     heading:
-      'We believe the spaces we inhabit shape the way we feel. Every detail is an opportunity to create something meaningful.',
+      'Contemporary luxury grounded in warmth, proportion, and quiet architectural clarity.',
     description:
-      'Founded by Saman Jamal in Karachi, Siro Studio approaches every project with quiet restraint, organic warmth, and timeless craft. From residential and commercial interiors to bespoke furniture and 3D visualization, our work balances everyday practicality with effortless elegance.',
+      'Founded by Lead Interior Designer Unzilla Niazi in DHA Phase 8, Karachi, Unzilla Interiors focuses on high-end residential spaces across DHA Karachi and Clifton. From architecture and turnkey renovations to 3D visualization and custom upholstered furniture, every detail blends cream, warm beige, taupe, charcoal grey, and soft brass accents.',
   },
   selectedWork: {
     label: 'SELECTED WORK*',
-    heading: 'Spaces built for everyday living.',
+    heading: 'Residences composed for calm luxury.',
     subheading:
-      'Recent residential interiors, hospitality spaces, lobbies, and bespoke installations crafted across Karachi.',
+      'High-end residential interiors, drawing room and bedroom makeovers, custom furniture, and turnkey renovations across DHA Karachi and Clifton.',
   },
   featuredProject: {
-    label: 'FEATURED WORK*',
-    heading: 'Spaces shaped by texture, light, and intention.',
+    label: 'SIGNATURE APPROACH*',
+    heading: 'Warm light, tailored upholstery, quiet luxury.',
     description:
-      'A curated dialogue between raw natural materials, custom joinery, and quiet architectural restraint.',
+      'A refined study in warm ambient cove lighting, custom upholstered furniture, and soft brass detailing.',
     ctaLabel: 'Discover the work',
-    projectSlug: 'sove',
-    image: '/src/assets/images/siro_craft_featured_1797277707504.jpg',
+    projectSlug: 'dha-phase-8-drawing-room',
+    image: '/src/assets/images/unzilla_featured_3d_craft_1798309564962.jpg',
   },
   expertise: {
     label: 'OUR EXPERTISE*',
-    heading: 'Considered spaces. Thoughtful details.',
+    heading: 'Luxury interiors. Thoughtful execution.',
     subheading:
-      'From spatial planning and 3D visualization to custom-made furniture, we create interiors that feel intentional, timeless, and unmistakably yours.',
-    statementTitle: 'Less ordinary, a lot more intentional.',
-    statementImage: '/src/assets/images/siro_hero_interior_1797277705415.jpg',
+      'Comprehensive interior design and architectural services tailored for high-end residences in DHA Karachi, Clifton, and across Karachi.',
+    statementTitle: 'Contemporary luxury & minimalist poise.',
+    statementImage: '/src/assets/images/unzilla_hero_living_1798309562200.jpg',
     cards: [
       {
-        id: 'interior-design-styling',
+        id: 'residential-luxury-interiors',
         number: '01',
-        title: 'Interior Design & Styling',
-        image: '/src/assets/images/siro_project_sove_1797277706386.jpg',
+        title: 'Residential Luxury Interiors',
+        image: '/src/assets/images/unzilla_hero_living_1798309562200.jpg',
         items: [
-          'Spatial planning & layouts',
-          'Textured walls & material selection',
-          'Residential & commercial interiors',
-          'Lighting & finishing curation',
+          'High-end residential space planning',
+          'Warm beige, cream & taupe palettes',
+          'Warm ambient cove lighting schemes',
+          'Soft gold & brass accent curation',
         ],
       },
       {
-        id: 'custom-made-furniture',
+        id: 'bespoke-custom-furniture',
         number: '02',
-        title: 'Custom-Made Furniture',
-        image: '/src/assets/images/siro_craft_featured_1797277707504.jpg',
+        title: 'Bespoke & Custom Furniture',
+        image: '/src/assets/images/unzilla_project_bespoke_dining_1798309565213.jpg',
         items: [
-          'Bespoke solid Sheesham wood pieces',
-          'PVC rattan & custom joinery',
-          'Sculptural installations',
-          'Functional art & object curation',
+          'Custom upholstered sofas & armchairs',
+          'Tailored headboards & dining seating',
+          'Charcoal marble & brass tables',
+          'Made-to-measure residential millwork',
         ],
       },
       {
-        id: '3d-visualization',
+        id: '3d-interior-visualization',
         number: '03',
-        title: '3D Visualization',
-        image: '/src/assets/images/siro_project_decent_icon_1797277706503.jpg',
+        title: '3D Interior Visualization',
+        image: '/src/assets/images/unzilla_featured_3d_craft_1798309564962.jpg',
         items: [
-          'Photorealistic architectural renders',
-          'Material & daylight studies',
-          'Concept & mood development',
-          'Pre-execution visual walkthroughs',
+          'Photorealistic interior renders',
+          'Lighting & cove glow simulations',
+          'Material & finish mood studies',
+          'Pre-renovation visual walkthroughs',
+        ],
+      },
+      {
+        id: 'architecture-turnkey-renovations',
+        number: '04',
+        title: 'Architecture & Turnkey Renovations',
+        image: '/src/assets/images/unzilla_project_turnkey_lobby_1798309563662.jpg',
+        items: [
+          'End-to-end architectural planning',
+          'Civil, stone & ceiling execution',
+          'Integrated brass & lighting details',
+          'Complete turnkey site supervision',
+        ],
+      },
+      {
+        id: 'bedroom-drawing-room-makeovers',
+        number: '05',
+        title: 'Bedroom & Drawing Room Makeovers',
+        image: '/src/assets/images/unzilla_project_master_suite_1798309564410.jpg',
+        items: [
+          'Formal drawing room transformations',
+          'Master suite & guest bedroom styling',
+          'Wall panelling, drapery & soft layers',
+          'Curated lighting & final dressing',
         ],
       },
     ] as ExpertiseCard[],
   },
   process: {
     label: 'PROCESS*',
-    heading: 'From discovery to realized craft.',
+    heading: 'From concept to turnkey completion.',
     subheading:
-      'Every space begins with listening closely. Our three-stage approach guides each project from early concept and 3D study to site styling and installation.',
-    ctaLabel: 'Inquire via Instagram',
+      'Guided directly by Unzilla Niazi, every residence moves smoothly from spatial brief and 3D visualization to custom upholstery and final handover.',
+    ctaLabel: 'Chat on WhatsApp',
     steps: [
       {
         number: '01',
-        title: 'Discovery',
+        title: 'Consultation & Brief',
         description:
-          'We begin by understanding your vision, lifestyle, and the architectural possibilities of your space.',
-        image: '/src/assets/images/siro_project_sove_1797277706386.jpg',
-        caption: '01 — Architectural site review, lifestyle dialogue & spatial possibilities.',
+          'We meet on site or virtually to understand your residence, lifestyle, spatial flow, and aesthetic goals across DHA Karachi and Clifton.',
+        image: '/src/assets/images/unzilla_project_drawing_room_1798309564170.jpg',
+        caption: '01 — Site walkthrough, lifestyle brief & spatial planning.',
       },
       {
         number: '02',
-        title: 'Concept & 3D Design',
+        title: 'Concept & 3D Visualization',
         description:
-          'We translate ideas into cohesive spatial layouts, material palettes, and detailed 3D visualizations.',
-        image: '/src/assets/images/siro_project_decent_icon_1797277706503.jpg',
-        caption: '02 — Material boards, daylight studies & pre-execution 3D visualization.',
+          'Every material—cream plaster, warm beige upholstery, charcoal stone, and soft brass—is previewed in photorealistic 3D renders with cove lighting studies.',
+        image: '/src/assets/images/unzilla_featured_3d_craft_1798309564962.jpg',
+        caption: '02 — Finish boards, lighting plans & photorealistic 3D renders.',
       },
       {
         number: '03',
-        title: 'Craft & Execution',
+        title: 'Turnkey Build & Styling',
         description:
-          'From bespoke furniture fabrication to site styling and final handover, every detail is realized with precision.',
-        image: '/src/assets/images/siro_project_raka_install_1797277707148.jpg',
-        caption: '03 — Custom Sheesham & stone fabrication, styling & final handover.',
+          'We manage renovations, bespoke furniture upholstery, brass hardware installation, and final dressing down to the last warm ambient reveal.',
+        image: '/src/assets/images/unzilla_project_turnkey_lobby_1798309563662.jpg',
+        caption: '03 — Bespoke furniture, architectural finishing & handover.',
         deliverables: [
-          'Bespoke solid Sheesham & rattan joinery',
-          'Hand-textured lime finishes & lighting',
-          'On-site styling & final curation',
+          'Warm ambient cove lighting integration',
+          'Custom upholstered furniture fabrication',
+          'Turnkey site supervision & final styling',
         ],
       },
     ] as ProcessStep[],
   },
   philosophy: {
-    label: 'OUR PHILOSOPHY*',
-    heading: 'Less ordinary, a lot more intentional.',
+    label: 'BRAND IDENTITY*',
+    heading: 'Quiet elegance shaped by three signature elements.',
     subheading:
-      'Guided by quiet restraint and material honesty, we design interiors and sculptural objects that age gracefully with daylight.',
+      'Our contemporary luxury and minimalist language pairs warm neutrals with disciplined architectural detailing.',
     items: [
       {
-        id: 'material-honesty',
-        title: 'Material Honesty',
+        id: 'warm-ambient-cove-lighting',
+        title: 'Warm Ambient Cove Lighting',
         description:
-          'Natural stone, solid Sheesham wood, and hand-applied lime textures that age gracefully and bring tactile warmth to every room.',
-        image: '/src/assets/images/siro_craft_featured_1797277707504.jpg',
+          'Concealed recessed lighting washes across cream and warm beige walls, sculpting architectural depth and creating a calm, inviting atmosphere day to night.',
+        image: '/src/assets/images/unzilla_project_turnkey_lobby_1798309563662.jpg',
       },
       {
-        id: 'quiet-restraint',
-        title: 'Quiet Restraint',
+        id: 'custom-upholstered-furniture',
+        title: 'Custom Upholstered Furniture',
         description:
-          'We design without visual clutter—removing the unnecessary until only proportion, daylight, and calm functionality remain.',
-        image: '/src/assets/images/siro_project_sove_1797277706386.jpg',
+          'Every sofa, armchair, dining chair, and headboard is tailored in tactile taupe and cream fabrics, proportioned precisely for the room it anchors.',
+        image: '/src/assets/images/unzilla_project_bespoke_dining_1798309565213.jpg',
       },
       {
-        id: 'bespoke-craft',
-        title: 'Bespoke Craft',
+        id: 'high-end-residential-focus',
+        title: 'High-End Residential Focus',
         description:
-          'Collaborating with master local artisans and studios to create one-of-a-kind furniture and architectural installations.',
-        image: '/src/assets/images/siro_project_raka_install_1797277707148.jpg',
+          'Dedicated to private homes across DHA Karachi and Clifton, balancing refined charcoal grey contrast and soft gold brass accents with effortless daily comfort.',
+        image: '/src/assets/images/unzilla_hero_living_1798309562200.jpg',
       },
     ] as PhilosophyItem[],
   },
   cta: {
     label: "LET'S TALK*",
-    heading: "A space in mind? Let's make it intentional.",
+    heading: 'Planning a luxury residence or room makeover?',
     subheading:
-      'Inquire via Instagram (@siro_studio) or hello@sirostudio.pk for residential interiors, hospitality spaces, and custom furniture in Karachi.',
-    ctaLabel: 'Inquire via Instagram',
-    rightImage: '/src/assets/images/siro_project_sweet_greens_1797277707537.jpg',
+      'Connect with Unzilla Niazi on WhatsApp (+92 330 2595555) or Instagram (@unzilla.interiors) for consultations across DHA Karachi, Clifton, and Karachi.',
+    ctaLabel: 'Chat on WhatsApp',
+    rightImage: '/src/assets/images/unzilla_project_master_suite_1798309564410.jpg',
   },
   footer: {
     leadLabel: "LET'S TALK*",
-    leadHeading: "A space in mind? Let's make it intentional.",
-    copyright: '© 2026 SIRO STUDIO',
-    descriptor: 'INDEPENDENT INTERIOR DESIGN STUDIO',
-    tagline: 'SPACES WITH PURPOSE · EST. 2026',
+    leadHeading: 'Refined spaces for contemporary living.',
+    copyright: '© 2026 UNZILLA INTERIORS',
+    descriptor: 'INTERIOR DESIGN & ARCHITECTURE',
+    tagline: 'DHA PHASE 8, KARACHI · EST. 2026',
   },
 };
 
 export const PROJECTS: ProjectItem[] = [
   {
     id: 'proj-1',
-    slug: 'sove',
-    title: 'SOVE',
-    category: 'Interior Styling & Finishes',
-    location: 'Karachi',
-    year: '2025',
+    slug: 'dha-phase-8-drawing-room',
+    title: 'Formal Drawing Room',
+    category: 'Bedroom & Drawing Room Makeovers',
+    location: 'DHA Phase 8, Karachi',
+    year: '2026',
     aspectRatio: '4/3',
-    image: '/src/assets/images/siro_project_sove_1797277706386.jpg',
-    secondaryImage: '/src/assets/images/siro_craft_featured_1797277707504.jpg',
-    scope: ['Hand-Textured Walls', 'Natural Stone Surfaces', 'Interior Styling', 'Material Selection'],
-    summary:
-      'A study in quiet luxury featuring hand-textured walls, warm neutral tones, and natural stone surfaces.',
-    description:
-      'A study in quiet luxury featuring hand-textured walls, warm neutral tones, and natural stone surfaces. Designed to celebrate raw daylight across chalky mineral plaster, monolithic travertine plinths, and hand-shaped solid timber seating.',
-    materials: [
-      'Hand-Applied Mineral Lime Plaster',
-      'Honed Travertine Stone',
-      'Solid Sheesham Wood Accents',
-      'Raw Linen & Ceramic Vessels',
+    image: '/src/assets/images/unzilla_project_drawing_room_1798309564170.jpg',
+    secondaryImage: '/src/assets/images/unzilla_featured_3d_craft_1798309564962.jpg',
+    scope: [
+      'Wall Panelling & Plaster',
+      'Warm Ambient Cove Lighting',
+      'Custom Upholstered Seating',
+      'Brass Accent Styling',
     ],
-    dimensions: 'Residential Sanctuary Elevation',
-    duration: 'Completed 2025',
-    ctaLabel: 'View SOVE',
+    summary:
+      'A serene formal drawing room pairing warm beige moldings, a taupe velvet sofa, cream bouclé chairs, and soft brass sconces.',
+    description:
+      'Designed as an understated hosting room in DHA Phase 8, Karachi, this formal drawing room balances classic architectural wall molding with contemporary minimalist furniture. Concealed warm ambient cove lighting highlights soft cream plaster tones while a charcoal grey marble fireplace and brushed brass tables anchor the seating arrangement.',
+    materials: [
+      'Warm Beige Architectural Mouldings',
+      'Taupe Velvet & Cream Bouclé Upholstery',
+      'Charcoal Grey Veined Marble Hearth',
+      'Brushed Soft Gold & Brass Hardware',
+    ],
+    dimensions: 'Formal Drawing Room Makeover',
+    duration: 'Completed 2026',
+    ctaLabel: 'View Drawing Room',
   },
   {
     id: 'proj-2',
-    slug: 'sweet-greens',
-    title: 'Sweet Greens',
-    category: 'Commercial / Hospitality',
-    location: 'DHA Phase 8, Karachi',
-    year: '2024',
+    slug: 'clifton-master-suite',
+    title: 'Calm Master Suite',
+    category: 'Bedroom & Drawing Room Makeovers',
+    location: 'Clifton, Karachi',
+    year: '2026',
     aspectRatio: '3/4',
-    image: '/src/assets/images/siro_project_sweet_greens_1797277707537.jpg',
-    secondaryImage: '/src/assets/images/siro_hero_interior_1797277705415.jpg',
-    scope: ['Hospitality Spatial Design', 'Collaboration with Azmiha Raza', 'Custom Seating & Rattan', 'Daylight Curation'],
-    summary: 'A calm, organic retail dining space designed in collaboration with Azmiha Raza.',
-    description:
-      'A calm, organic retail dining space designed in collaboration with Azmiha Raza in DHA Phase 8, Karachi. Warm earth-toned walls, solid timber dining tables, woven rattan seating, and monolithic stone service counters soften the boundary between retail energy and serene hospitality.',
-    materials: [
-      'Earth-Tinted Lime Plaster',
-      'Woven Rattan & Solid Timber',
-      'Honed Natural Stone Counter',
-      'Terracotta & Living Olive Planters',
+    image: '/src/assets/images/unzilla_project_master_suite_1798309564410.jpg',
+    secondaryImage: '/src/assets/images/unzilla_hero_living_1798309562200.jpg',
+    scope: [
+      'Custom Upholstered Headboard',
+      'Fluted Timber Panelling',
+      'Ambient Cove Ceiling',
+      'Soft Gold Pendants',
     ],
-    dimensions: 'DHA Phase 8 Retail Dining Interior',
-    duration: 'Completed 2024',
-    ctaLabel: 'See Sweet Greens',
+    summary:
+      'A tranquil master bedroom suite defined by a wall-to-wall taupe headboard washed in warm concealed cove lighting.',
+    description:
+      'Conceived as a restful private sanctuary in Clifton, Karachi, this master bedroom pairs fluted warm beige timber panels with an oversized custom upholstered taupe headboard. Layered recessed cove lighting replaces harsh overhead glare, complemented by crisp cream linens, brushed brass pendant globes, and a deep charcoal grey woven rug.',
+    materials: [
+      'Custom Taupe Upholstered Headboard',
+      'Warm Beige Fluted Timber Panelling',
+      'Brushed Soft Gold Pendant Lights',
+      'Cream Linen & Charcoal Grey Wool Rug',
+    ],
+    dimensions: 'Master Bedroom Suite Makeover',
+    duration: 'Completed 2026',
+    ctaLabel: 'See Master Suite',
   },
   {
     id: 'proj-3',
-    slug: 'the-decent-icon',
-    title: 'The Decent Icon',
-    category: 'Residential Lobby & 3D',
-    location: 'Bath Island, Clifton',
-    year: '2024',
+    slug: 'turnkey-residence-foyer',
+    title: 'Travertine Residence Foyer',
+    category: 'Architecture & Turnkey Renovations',
+    location: 'DHA Karachi',
+    year: '2025',
     aspectRatio: '3/4',
-    image: '/src/assets/images/siro_project_decent_icon_1797277706503.jpg',
-    secondaryImage: '/src/assets/images/siro_project_sove_1797277706386.jpg',
-    scope: ['Grand Lobby Design', '3D Architectural Visualization', 'Commissioned for Decent Group', 'Daylight & Stone Study'],
-    summary:
-      'Grand entrance lobby interior design and architectural 3D visualization for Decent Group.',
-    description:
-      'Grand entrance lobby interior design and architectural 3D visualization for Decent Group in Bath Island, Clifton. Vertical fluted stone columns, a monolithic travertine concierge desk, and warm bronze portal framing establish an immediate sense of permanence and arrival.',
-    materials: [
-      'Fluted Cream Limestone Cladding',
-      'Monolithic Travertine Concierge Desk',
-      'Brushed Bronze Elevator Portals',
-      'Indirect Cove Architectural Lighting',
+    image: '/src/assets/images/unzilla_project_turnkey_lobby_1798309563662.jpg',
+    secondaryImage: '/src/assets/images/unzilla_project_drawing_room_1798309564170.jpg',
+    scope: [
+      'Architecture & Turnkey Build',
+      'Travertine Wall Cladding',
+      'Linear Cove Illumination',
+      'Brushed Brass Handrail',
     ],
-    dimensions: 'Double-Height Entrance Lobby',
-    duration: 'Completed 2024',
-    ctaLabel: 'Explore The Decent Icon',
+    summary:
+      'A double-height turnkey foyer renovation uniting cream travertine planes, concealed cove ribbons, and charcoal stone inlays.',
+    description:
+      'This turnkey architectural renovation in DHA Karachi transforms the primary entrance into a calm gallery-like arrival sequence. Warm beige travertine cladding sweeps across the stairwell, framed by sharp linear cove lighting, a slim brushed brass handrail, and contrasting charcoal grey stone flooring inlays.',
+    materials: [
+      'Honed Cream & Warm Beige Travertine',
+      'Charcoal Grey Stone Floor Inlay',
+      'Slim Brushed Brass Architectural Rail',
+      'Concealed Warm LED Cove Profiles',
+    ],
+    dimensions: 'Double-Height Entrance & Staircase',
+    duration: 'Completed 2025',
+    ctaLabel: 'Explore Renovation',
   },
   {
     id: 'proj-4',
-    slug: 'siro-raka-installation',
-    title: 'Siro × Raka Installation',
-    category: 'Bespoke Furniture & Art',
-    location: 'Karachi',
-    year: '2024',
+    slug: 'bespoke-dining-commission',
+    title: 'Sculptural Dining Room',
+    category: 'Bespoke & Custom Furniture',
+    location: 'DHA Phase 8, Karachi',
+    year: '2025',
     aspectRatio: '5/4',
-    image: '/src/assets/images/siro_project_raka_install_1797277707148.jpg',
-    secondaryImage: '/src/assets/images/siro_craft_featured_1797277707504.jpg',
-    scope: ['Sculptural Installation', 'Bent Wood & Steel Joinery', 'Quartz Monolith Base', 'Asymmetric Mirror'],
-    summary:
-      'A floor-to-ceiling sculptural installation combining bent wood, stainless steel details, quartz stone, and an asymmetric mirror.',
-    description:
-      'A floor-to-ceiling sculptural installation combining bent wood, stainless steel details, quartz stone, and an asymmetric mirror. Created in dialogue with local craft studios, fluid steam-bent timber ribs rise from a rough-hewn stone plinth to frame an organic mirror sweep.',
-    materials: [
-      'Steam-Bent Solid Wood Ribs',
-      'Brushed Stainless Steel Inlays',
-      'Honed Quartz & Natural Stone Plinth',
-      'Custom Asymmetric Frameless Mirror',
+    image: '/src/assets/images/unzilla_project_bespoke_dining_1798309565213.jpg',
+    secondaryImage: '/src/assets/images/unzilla_featured_3d_craft_1798309564962.jpg',
+    scope: [
+      'Custom Upholstered Dining Chairs',
+      'Charcoal Marble & Brass Table',
+      'Vaulted Cove Ceiling',
+      'Illuminated Wall Niches',
     ],
-    dimensions: 'Floor-to-Ceiling Bespoke Installation',
-    duration: 'Completed 2024',
-    ctaLabel: 'Discover Installation',
+    summary:
+      'Bespoke curved dining chairs paired with a sculpted charcoal marble and brushed brass table beneath a warm vaulted cove.',
+    description:
+      'Every element in this DHA Phase 8 dining room was custom-detailed to elevate everyday gatherings. Curved warm beige upholstered dining chairs with brass-tipped legs surround a sculptural charcoal grey marble table resting on a soft gold architectural base, illuminated by glowing recessed display niches and a vaulted cream ceiling.',
+    materials: [
+      'Charcoal Grey Marble Tabletop',
+      'Brushed Soft Gold Pedestal Base',
+      'Custom Warm Beige Upholstered Chairs',
+      'Cream Limewash & Recessed Cove Niches',
+    ],
+    dimensions: 'Private Residence Dining Room',
+    duration: 'Completed 2025',
+    ctaLabel: 'Discover Furniture',
   },
 ];

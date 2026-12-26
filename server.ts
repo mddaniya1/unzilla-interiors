@@ -6,7 +6,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const INQUIRIES_FILE = '/tmp/siro-studio-inquiries.json';
+const INQUIRIES_FILE = '/tmp/unzilla-interiors-inquiries.json';
 
 interface InquiryRecord {
   id: string;
@@ -47,7 +47,7 @@ async function startServer() {
   app.use(express.json({ limit: '256kb' }));
 
   app.get('/api/health', (_req, res) => {
-    res.json({ status: 'ok', service: 'siro-studio' });
+    res.json({ status: 'ok', service: 'unzilla-interiors' });
   });
 
   app.get('/api/inquiries', (_req, res) => {
@@ -70,16 +70,16 @@ async function startServer() {
     const errors: Record<string, string> = {};
     if (!firstName) errors.firstName = 'First name is required.';
     if (!lastName) errors.lastName = 'Last name is required.';
-    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       errors.email = 'Please enter a valid email address.';
     }
-    if (phone && !/^[+\d\s()-]{7,20}$/.test(phone)) {
-      errors.phone = 'Please enter a valid phone number.';
+    if (!phone || !/^[+\d\s()-]{7,20}$/.test(phone)) {
+      errors.phone = 'Please enter a valid phone or WhatsApp number.';
     }
     if (!location) errors.location = 'Project location is required.';
     if (!message || message.length < 10) {
       errors.message =
-        'Please share a brief description of your interior or furniture project (at least 10 characters).';
+        'Please share a brief description of your interior or renovation project (at least 10 characters).';
     }
 
     if (Object.keys(errors).length > 0) {
@@ -91,7 +91,7 @@ async function startServer() {
       return;
     }
 
-    const id = `SR-${Date.now().toString(36).toUpperCase()}`;
+    const id = `UI-${Date.now().toString(36).toUpperCase()}`;
     const record: InquiryRecord = {
       id,
       firstName,
@@ -115,7 +115,7 @@ async function startServer() {
       res.status(500).json({
         ok: false,
         error:
-          'Unable to store your inquiry right now. Please contact us via Instagram (@siro_studio) or hello@sirostudio.pk.',
+          'Unable to store your inquiry right now. Please contact Unzilla Interiors on WhatsApp (+92 330 2595555) or Instagram (@unzilla.interiors).',
       });
     }
   });
@@ -137,7 +137,7 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Siro Studio server listening on port ${PORT}`);
+    console.log(`Unzilla Interiors server listening on port ${PORT}`);
   });
 }
 
